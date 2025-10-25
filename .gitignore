@@ -1,0 +1,56 @@
+cat > .gitignore << 'EOF'
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+data/farmers/yo.db
+data/simulations.db
+data/species.db
+
+# Backup files
+Backups/
+*~
+*.bak
+*.backup
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-*
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Documentation
+*.odt
+*.docx
+
+# Logs
+*.log
+logs/
+
+# Local development files
+/local/
+/dev/
+EOF
